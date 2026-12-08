@@ -23783,3 +23783,383 @@ D. Systemic error
 E. Transcription error
 Answer: B. Medication error
 Why this is correct: Correct Answer: B. Medication error Administering the wrong medication is a classic example of a medication error, highlighting the need for double-checking drug administration. A. Diagnostic error: Relates to incorrect or delayed diagnoses, not medication administration. C. Procedural error: Refers to mistakes in performing a procedure, not prescribing or administering medication. D. Systemic error: Involves failures in the healthcare system, such as poor communication or insufficient protocols. E. Transcription error: Occurs when orders are incorrectly transcribed, not the actual administration of medication.
+
+MSK / Week 20 / Gait TBL
+Question 4729
+A 30-year-old woman presents to the gait laboratory for an evaluation 6 months after a knee operation. A pressure mat records the distance from the point where her left heel strikes the ground to the point where the same heel strikes the ground again. Which one of the following measurements does this distance represent?
+A. Step length
+B. Stride length
+C. Step width
+D. Foot angle
+E. Walking speed
+Answer: B. Stride length
+Order: First
+Difficulty: Easy
+Why this is correct:
+Stride length is the distance covered in one complete gait cycle, from initial contact of one limb to the next initial contact of the same limb, and it equals one right step plus one left step.
+Why the other answers are wrong:
+A. Step length runs from the heel strike of one limb to the heel strike of the opposite limb, which is half of what was measured.
+C. Step width is the side-to-side distance between the heels during double stance.
+D. Foot angle is the angle between the long axis of the foot and the line of progression.
+E. Walking speed is distance moved over a period of time, and no time was recorded here.
+
+MSK / Week 20 / Gait TBL
+Question 4730
+A 68-year-old man presents to the clinic for follow-up 6 weeks after a hip replacement. To track his recovery, his physical therapist counts the number of steps he takes while he walks down the hallway for exactly 1 minute. Which one of the following measurements does this count represent?
+A. Stride time
+B. Step time
+C. Cadence
+D. Stride length
+E. Step width
+Answer: C. Cadence
+Order: First
+Difficulty: Easy
+Why this is correct:
+Cadence is the number of steps per minute, also called the step rate, and a decreased cadence can indicate an abnormality.
+Why the other answers are wrong:
+A. Stride time is the time taken to complete one full gait cycle.
+B. Step time is the time taken to complete a single step.
+D. Stride length is a distance, measured from heel strike to the next heel strike of the same limb.
+E. Step width is the side-to-side distance between the heels and increases with instability.
+
+MSK / Week 20 / Gait TBL
+Question 4731
+A 25-year-old man presents to the gait laboratory as a healthy volunteer. He walks at a comfortable speed across a pressure mat that records how long his right foot is in contact with the ground during each gait cycle. Which one of the following percentages of the gait cycle does his right limb most likely spend in stance phase?
+A. 20%
+B. 40%
+C. 50%
+D. 60%
+E. 80%
+Answer: D. 60%
+Order: First
+Difficulty: Easy
+Why this is correct:
+Stance phase runs from heel strike to toe-off and is usually about 60% of the walking gait cycle, with swing phase taking the remaining 40%.
+Why the other answers are wrong:
+A. This is the combined length of the two periods of double limb support, which are about 10% each.
+B. This is the share of the walking cycle spent in swing phase, and it is the stance share only in running.
+C. Stance and swing aren't equal in normal walking, because stance is the longer phase.
+E. Stance doesn't take up this much of the cycle, even at slow walking speeds in a healthy adult.
+
+MSK / Week 20 / Gait TBL
+Question 4732
+An 82-year-old woman presents to the clinic after two falls at home in the past 3 months. She walks much more slowly than she did a year ago, and she has no pain or focal weakness. Compared with her earlier, faster walking, which one of the following changes in her gait cycle is most likely?
+A. Longer stance phase and longer double limb support
+B. Longer swing phase and shorter double limb support
+C. Shorter stance phase and longer double limb support
+D. Shorter stance phase and no double limb support
+E. Longer swing phase and two float periods
+Answer: A. Longer stance phase and longer double limb support
+Order: Second
+Difficulty: Medium
+Why this is correct:
+A slower gait has a longer stance phase and a shorter swing phase, which lengthens the periods when both feet are on the ground.
+Why the other answers are wrong:
+B. This describes a faster gait, in which stance shortens and swing lengthens.
+C. Double limb support lengthens only when stance lengthens, so these two changes don't occur together.
+D. Loss of double limb support with a short stance phase describes running.
+E. Float periods, when both feet are off the ground, occur only in running.
+
+MSK / Week 20 / Gait TBL
+Question 4733
+A 22-year-old woman who runs track presents to the sports medicine clinic for a gait analysis. Video is recorded while she walks and then while she runs on a treadmill, and the two recordings are compared frame by frame. Which one of the following features is present in her running gait but absent from her walking gait?
+A. Two periods with both feet on the ground
+B. Two periods with both feet off the ground
+C. A stance phase longer than the swing phase
+D. A stance phase of about 60% of the cycle
+E. A swing phase that begins after toe-off
+Answer: B. Two periods with both feet off the ground
+Order: Second
+Difficulty: Medium
+Why this is correct:
+Running has two float periods in which neither foot touches the ground, and it has no double limb support.
+Why the other answers are wrong:
+A. Double limb support is a feature of walking, and running has none.
+C. This is true of walking, where stance is about 60%, and it reverses in running.
+D. In running the stance phase shortens to about 40% and swing lengthens to about 60%.
+E. Swing follows toe-off in both walking and running, so this doesn't separate them.
+
+MSK / Week 20 / Gait TBL
+Question 4734
+A 34-year-old man presents to the clinic with a slapping sound when his right foot meets the floor, 3 weeks after a blow to the front of his shin. His heel strikes first, and then the forefoot drops quickly to the ground. Which one of the following normally controls the lowering of the forefoot after heel strike?
+A. Concentric contraction of the ankle plantarflexors
+B. Eccentric contraction of the ankle plantarflexors
+C. Concentric contraction of the ankle dorsiflexors
+D. Isometric contraction of the ankle dorsiflexors
+E. Eccentric contraction of the ankle dorsiflexors
+Answer: E. Eccentric contraction of the ankle dorsiflexors
+Order: Second
+Difficulty: Medium
+Why this is correct:
+At heel strike and early loading response, tibialis anterior lengthens under tension to let the ankle plantarflex in a controlled way, which absorbs force and prevents foot slap.
+Why the other answers are wrong:
+A. The plantarflexors contract concentrically in terminal stance and pre-swing to push off.
+B. The plantarflexors work eccentrically later in loading response and midstance to control dorsiflexion.
+C. The dorsiflexors contract concentrically in initial swing and mid-swing to clear the toes.
+D. The dorsiflexors contract isometrically in terminal swing to hold the ankle in neutral.
+
+MSK / Week 20 / Gait TBL
+Question 4735
+A 41-year-old man presents to the clinic 4 months after repair of a ruptured right Achilles tendon. His calf muscles are weak, and he can't push off with the right foot when he walks. Which one of the following pairs of subphases depends most on concentric contraction of the weak muscles?
+A. Heel strike and loading response
+B. Loading response and midstance
+C. Terminal stance and pre-swing
+D. Initial swing and mid-swing
+E. Mid-swing and terminal swing
+Answer: C. Terminal stance and pre-swing
+Order: Third
+Difficulty: Medium
+Why this is correct:
+The plantarflexors contract concentrically as the heel lifts in terminal stance and as the limb pushes off the toes in pre-swing.
+Why the other answers are wrong:
+A. The plantarflexors play no role at heel strike and work eccentrically during loading response.
+B. The plantarflexors work eccentrically in these subphases to control dorsiflexion.
+D. At the start of swing, plantarflexor activity gives way to dorsiflexor activity to clear the toes.
+E. The ankle is controlled by the dorsiflexors in these subphases, first concentrically and then isometrically.
+
+MSK / Week 20 / Gait TBL
+Question 4736
+A 20-year-old man who runs sprints presents to the clinic with pain in the back of his right thigh, and a hamstring strain is diagnosed. The pain is sharpest at the moments when the hamstrings lengthen under tension to slow the forward-swinging lower leg. Which one of the following pairs of subphases includes this eccentric contraction of the knee flexors?
+A. Heel strike and loading response
+B. Loading response and midstance
+C. Terminal stance and pre-swing
+D. Pre-swing and initial swing
+E. Mid-swing and terminal swing
+Answer: E. Mid-swing and terminal swing
+Order: Third
+Difficulty: Hard
+Why this is correct:
+The knee flexors contract eccentrically in mid-swing and terminal swing to decelerate the extending lower leg in preparation for heel strike.
+Why the other answers are wrong:
+A. The knee flexors are active in these subphases, but they contract concentrically to stabilize the knee and extend the hip.
+B. The hamstrings contract concentrically here to help extend the hip.
+C. The main eccentric activity in these subphases is in the hip flexors, not the knee flexors.
+D. The knee is flexing in these subphases to clear the foot, so the knee flexors aren't lengthening.
+
+MSK / Week 20 / Gait TBL
+Question 4737
+A 55-year-old woman presents to the clinic with trouble swinging her left leg forward since an operation that injured the nerve supply to her iliopsoas. Hip flexion against resistance is weak, and knee and ankle strength are normal. Which one of the following sets of subphases relies on concentric contraction of the weak muscle to accelerate the thigh?
+A. Pre-swing, initial swing, and mid-swing
+B. Midstance, terminal stance, and pre-swing
+C. Initial swing, mid-swing, and terminal swing
+D. Mid-swing, terminal swing, and heel strike
+E. Heel strike, loading response, and midstance
+Answer: A. Pre-swing, initial swing, and mid-swing
+Order: Third
+Difficulty: Hard
+Why this is correct:
+The hip flexors begin contracting concentrically during pre-swing to accelerate the thigh, continue through initial swing, and decrease during mid-swing.
+Why the other answers are wrong:
+B. In terminal stance and early pre-swing the hip flexors work eccentrically to decelerate the body's forward progression.
+C. The hip flexors are active at the start of swing but not by terminal swing, when the hip extensors contract.
+D. The hip extensors, not the hip flexors, contract concentrically in terminal swing and at heel strike.
+E. The hip extensors and hamstrings extend the hip through these subphases.
+
+MSK / Week 20 / Gait TBL
+Question 4738
+A 28-year-old woman presents to the gait laboratory as a healthy volunteer. Electrodes over her tibialis anterior show that during terminal swing the muscle is active while the ankle stays fixed in a neutral position ahead of heel strike. Which one of the following types of muscle activation is occurring?
+A. Concentric activation
+B. Eccentric activation
+C. Passive lengthening
+D. Isometric activation
+E. Reflex relaxation
+Answer: D. Isometric activation
+Order: Second
+Difficulty: Medium
+Why this is correct:
+Isometric activation generates tension with no joint movement, and the dorsiflexors work this way in terminal swing to hold the ankle in neutral for heel strike.
+Why the other answers are wrong:
+A. Concentric activation shortens the muscle and moves the joint, as the dorsiflexors do in initial swing.
+B. Eccentric activation lengthens the muscle under tension, as the dorsiflexors do just after heel strike.
+C. The muscle is generating tension here, so it isn't being stretched passively.
+E. The recording shows the muscle is active, not relaxed.
+
+MSK / Week 20 / Gait TBL
+Question 4739
+A 47-year-old man presents to the clinic with buckling of his right knee when he walks, 2 months after a femoral nerve injury. His quadriceps is weak. The knee gives way just after his heel strikes, as weight is transferred onto the limb and the foot comes flat. Which one of the following normally prevents excessive knee flexion at this point in the gait cycle?
+A. Concentric contraction of the knee flexors
+B. Eccentric contraction of the knee extensors
+C. Eccentric contraction of the hip flexors
+D. Concentric contraction of the plantarflexors
+E. Isometric contraction of the dorsiflexors
+Answer: B. Eccentric contraction of the knee extensors
+Order: Third
+Difficulty: Hard
+Why this is correct:
+During loading response the quadriceps lengthens under tension to accept weight, absorb shock, and prevent excessive knee flexion.
+Why the other answers are wrong:
+A. The hamstrings contract concentrically at heel strike, which flexes the knee and can't prevent it from buckling.
+C. Iliopsoas works eccentrically in terminal stance to slow the body's forward progression.
+D. The plantarflexors contract concentrically at push-off in terminal stance and pre-swing.
+E. The dorsiflexors contract isometrically in terminal swing to hold the ankle in neutral.
+
+MSK / Week 20 / Gait TBL
+Question 4740
+A 26-year-old woman presents to the clinic with a limp 2 days after she sprained her right ankle. The ankle is swollen and tender over the lateral side. When she walks, she hurries off the right foot and takes a shorter step with the left. Which one of the following changes on the right side best describes this gait?
+A. Shortened stance phase relative to swing
+B. Shortened swing phase relative to stance
+C. Drop of the pelvis during stance phase
+D. Circumduction of the limb during swing
+E. Scraping of the toes during swing phase
+Answer: A. Shortened stance phase relative to swing
+Order: Second
+Difficulty: Easy
+Why this is correct:
+An antalgic gait is a limp that avoids pressure on a painful limb, so the stance phase on that side is shortened relative to swing.
+Why the other answers are wrong:
+B. Spending longer in stance would put more weight on the painful ankle, which is the opposite of this gait.
+C. A pelvic drop is the finding in a Trendelenburg gait from weak hip abductors.
+D. Swinging the limb in a semicircle is the hemiplegic gait of a central lesion.
+E. Toe scraping is the finding in a steppage gait from weak dorsiflexors.
+
+MSK / Week 20 / Gait TBL
+Question 4741
+A 58-year-old man with a 30-year history of heavy alcohol use presents to the clinic with unsteadiness. He walks with his feet wide apart, his steps vary in length, and he can't walk in a straight line. Strength and sensation in his legs are normal. Which one of the following gaits is most likely?
+A. Antalgic gait
+B. Festinating gait
+C. Steppage gait
+D. Ataxic (cerebellar) gait
+E. Scissors gait
+Answer: D. Ataxic (cerebellar) gait
+Order: Second
+Difficulty: Easy
+Why this is correct:
+A widened base, irregular step length, and inability to walk in a straight line mark the cerebellar gait, and chronic alcohol abuse is one of its causes.
+Why the other answers are wrong:
+A. An antalgic gait is a limp from pain with a shortened stance phase, and he has no pain.
+B. A festinating gait has short, quick steps with a forward lean and is seen in Parkinson's disease.
+C. A steppage gait comes from weak dorsiflexors, and his strength is normal.
+E. A scissors gait has stiff, adducted legs that cross, as in spastic cerebral palsy.
+
+MSK / Week 20 / Gait TBL
+Question 4742
+A 67-year-old woman presents to the clinic for follow-up 3 months after a stroke of the left cerebral hemisphere. She has weakness and increased tone on the right side. Her right leg is stiff and extended, and she swings it outward in a semicircle with each step so the foot doesn't drag. Which one of the following gaits is this?
+A. Trendelenburg gait
+B. Lurching gait
+C. Circumductory (hemiplegic) gait
+D. Ataxic (cerebellar) gait
+E. Shuffling gait
+Answer: C. Circumductory (hemiplegic) gait
+Order: Second
+Difficulty: Medium
+Why this is correct:
+A central lesion such as a stroke causes unilateral weakness and spasticity, and the stiff, extended limb either drags or is swung around in a semicircle.
+Why the other answers are wrong:
+A. A Trendelenburg gait is a pelvic drop or trunk lean from weak hip abductors.
+B. A lurching gait is a backward lean of the trunk from a weak gluteus maximus.
+D. A cerebellar gait is wide-based and unsteady and follows damage to the cerebellum, not the cerebrum.
+E. A shuffling gait has both feet dragging with slow, short steps and no semicircular swing.
+
+MSK / Week 20 / Gait TBL
+Question 4743
+A 71-year-old man presents to the clinic with a change in his walking over the past 2 years. He has trouble starting to walk and sometimes freezes in doorways. Once he is moving, his trunk leans forward and his steps become short and quick, as if he is chasing his center of gravity. Which one of the following is the most likely underlying cause?
+A. Degeneration of the cerebellum
+B. Hypertonia of the hip adductors
+C. Weakness of the ankle dorsiflexors
+D. Injury to the inferior gluteal nerve
+E. Degeneration of the substantia nigra
+Answer: E. Degeneration of the substantia nigra
+Order: Third
+Difficulty: Medium
+Why this is correct:
+This is a festinating gait, which affects people with Parkinson's disease, caused by degeneration of cells in the substantia nigra and a decrease in dopamine.
+Why the other answers are wrong:
+A. Cerebellar degeneration causes a wide-based, unsteady gait with irregular steps.
+B. Adductor hypertonia causes a scissors gait in which the knees and thighs cross.
+C. Dorsiflexor weakness causes a steppage gait with toe scraping and a high step.
+D. This injury weakens gluteus maximus and causes a lurching gait with a backward lean.
+
+MSK / Week 20 / Gait TBL
+Question 4744
+A 52-year-old man presents to the clinic with an abnormal gait since a posterior hip operation. When his right heel strikes and the limb takes his weight, he throws his upper body backward with the right hip hyperextended. His stride is slow and long, and his pelvis stays level when he stands on the right leg. Which one of the following nerves is most likely injured?
+A. Superior gluteal nerve
+B. Inferior gluteal nerve
+C. Femoral nerve
+D. Common fibular nerve
+E. Obturator nerve
+Answer: B. Inferior gluteal nerve
+Order: Third
+Difficulty: Hard
+Why this is correct:
+This is a lurching gait from weakness of gluteus maximus, which the inferior gluteal nerve supplies, and leaning back during loading response prevents the hip from collapsing into flexion.
+Why the other answers are wrong:
+A. Injury to this nerve weakens the hip abductors and causes a Trendelenburg gait, but his pelvis stays level.
+C. Injury to this nerve weakens the quadriceps and lets the knee buckle during loading response.
+D. Injury to this nerve weakens the dorsiflexors and causes a steppage gait.
+E. Injury to this nerve weakens the hip adductors and doesn't produce a backward trunk lean.
+
+MSK / Week 20 / Gait TBL
+Question 4745
+A 7-year-old boy with spastic cerebral palsy presents to the clinic for a gait evaluation. He was born at 28 weeks of gestation. He takes slow, small steps with his knees bent and his ankles plantarflexed, and his knees and thighs cross in front of each other as he walks. Which one of the following best explains the crossing of his legs?
+A. Weakness of the hip abductors
+B. Weakness of the ankle dorsiflexors
+C. Hypertonia of the hip adductors
+D. Paralysis of the gluteus maximus
+E. Degeneration of the cerebellum
+Answer: C. Hypertonia of the hip adductors
+Order: Second
+Difficulty: Medium
+Why this is correct:
+A scissors gait, also called a spastic diplegic gait, comes from increased tone in the adductors, which pulls the stiff legs together so the knees and thighs hit or cross.
+Why the other answers are wrong:
+A. Abductor weakness causes a Trendelenburg gait with a pelvic drop, not crossing of the thighs.
+B. Dorsiflexor weakness causes foot drop and a steppage gait.
+D. Gluteus maximus paralysis causes a lurching gait with a backward lean of the trunk.
+E. Cerebellar disease causes a wide-based gait, which is the opposite of legs that cross.
+
+MSK / Week 20 / Gait TBL
+Question 4746
+An 84-year-old woman presents to the clinic after a fall at home. She has stiff hips and knees and generalized leg weakness. When she walks, her feet never fully leave the floor and drag along it, and her steps are slow and short. Her trunk is upright, and her steps don't speed up as she goes. Which one of the following gaits is most likely?
+A. Festinating gait
+B. Steppage gait
+C. Antalgic gait
+D. Shuffling gait
+E. Trendelenburg gait
+Answer: D. Shuffling gait
+Order: Second
+Difficulty: Medium
+Why this is correct:
+A shuffling gait is walking without lifting the feet completely off the ground, with dragging feet and slower, shorter steps, and its causes include natural aging, joint tightness, and muscle weakness.
+Why the other answers are wrong:
+A. A festinating gait has short, quick steps that speed up as the trunk leans forward, and hers don't.
+B. A steppage gait has a high step to clear a dropped foot, not feet that stay on the floor.
+C. An antalgic gait is a one-sided limp from pain with a shortened stance phase.
+E. A Trendelenburg gait is a pelvic drop or trunk lean from weak hip abductors.
+
+MSK / Week 20 / Gait TBL
+Question 4747
+A 59-year-old man with a 20-year history of poorly controlled diabetes mellitus presents to the clinic because he trips over his toes. He has numbness in both feet and weak ankle dorsiflexion. When he walks, his toes point downward during swing, he lifts his knees high to clear them, and his feet slap the floor. Which one of the following gaits is this?
+A. Scissors (spastic diplegic) gait
+B. Circumductory (hemiplegic) gait
+C. Festinating gait
+D. Lurching gait
+E. Steppage (neuropathic) gait
+Answer: E. Steppage (neuropathic) gait
+Order: Second
+Difficulty: Easy
+Why this is correct:
+Peripheral neuropathy weakens the ankle dorsiflexors, so the toes point down and scrape during swing, and the patient compensates with a higher step and a foot slap.
+Why the other answers are wrong:
+A. This gait comes from increased tone in the adductors, and nerve damage would decrease muscle activity.
+B. This gait comes from a lesion in the central nervous system, not the peripheral nerves.
+C. This gait is seen in Parkinson's disease, which affects the central nervous system.
+D. This gait comes from weakness of gluteus maximus and shows a backward lean of the trunk.
+
+MSK / Week 20 / Gait TBL
+Question 4748
+A 45-year-old woman presents to the clinic with a limp since a left hip operation in which the superior gluteal nerve was injured. Abduction of the left hip is weak, and the rest of her leg strength is normal. Which one of the following findings is most likely when she stands on her left leg and swings her right leg forward?
+A. Drop of the right side of the pelvis
+B. Drop of the left side of the pelvis
+C. Backward lean of the trunk at heel strike
+D. Circumduction of the right lower limb
+E. Scraping of the right toes on the floor
+Answer: A. Drop of the right side of the pelvis
+Order: Third
+Difficulty: Medium
+Why this is correct:
+The superior gluteal nerve supplies the hip abductors, and when they are weak on the stance side the contralateral pelvis drops during swing, which is the uncompensated Trendelenburg gait.
+Why the other answers are wrong:
+B. The pelvis drops on the swing side, opposite the weak abductors, not on the stance side.
+C. A backward lean is the lurching gait of gluteus maximus weakness from inferior gluteal nerve injury.
+D. Circumduction is seen with a stiff, spastic limb after a central lesion.
+E. Toe scraping comes from weak dorsiflexors after fibular nerve injury.
